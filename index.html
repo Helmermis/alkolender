@@ -76,14 +76,13 @@ h1, h2, h3 { text-wrap: balance; margin: 0; }
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
 }
-.topbar .wrap { display: flex; gap: 14px; align-items: center; padding-block: 8px; max-width: 1320px; }
+.topbar .wrap { display: flex; gap: 14px; align-items: center; padding-block: 8px; max-width: 1440px; }
 .brand { font-family: var(--f-display); color: var(--gold); text-decoration: none; font-size: var(--t-lg); letter-spacing: .02em; white-space: nowrap; }
 .nav { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; min-width: 0; }
 /* phones scroll the menu sideways; the fade says there is more until the end is reached */
 .nav.more { -webkit-mask-image: linear-gradient(90deg, #000 80%, transparent); mask-image: linear-gradient(90deg, #000 80%, transparent); }
 @media (min-width: 721px) {
-  .nav { flex-wrap: wrap; overflow: visible; row-gap: 2px; }
-  .nav a { padding: 6px 9px; }
+  .nav a { padding: 6px 8px; }
 }
 .nav::-webkit-scrollbar { display: none; }
 .nav a { color: var(--muted); text-decoration: none; font-size: var(--t-sm); font-weight: 600; padding: 6px 10px; border-radius: 999px; white-space: nowrap; }
@@ -591,8 +590,6 @@ button.award:hover { border-color: var(--gold); }
         </div>
         <div class="karing-tools">
           <div class="chips" id="karingYears" role="group" aria-label="Kåringens år"></div>
-          <button class="btn gold" type="button" id="karingShare">Del kåringen</button>
-          <span class="form-msg" id="karingMsg" role="status"></span>
         </div>
         <div id="karingBody"></div>
       </div>
@@ -2095,7 +2092,6 @@ function renderKaring() {
   $("karingYears").innerHTML = ys.map(k => `<button class="chip" type="button" data-ky="${k}" aria-pressed="${k === y}">${k}</button>`).join("");
   // the live year's winners would give away doors this visitor has not opened yet
   const closed = BEERS.filter(b => b.y === y && !visible(b));
-  $("karingShare").hidden = !!closed.length;
   if (closed.length) {
     $("karingBody").innerHTML = `<div class="panel karing-lock"><p class="note" style="margin:0">Du har ${closed.length} ${closed.length === 1 ? "lukket låge" : "lukkede låger"} i ${y}. Kåringen afslører hvad der er bag dem.</p><button class="btn" type="button" id="karingReveal">Åbn alle låger og se kåringen</button></div>`;
     $("karingReveal").onclick = () => { closed.forEach(b => state.open.add(b.id)); reveal(closed.map(b => b.id), 0); };
@@ -2110,15 +2106,7 @@ function renderKaring() {
   }).join("")}</div>`;
   bindTips($("karingBody"));
 }
-$("karingYears").addEventListener("click", e => { const b = e.target.closest("[data-ky]"); if (!b) return; karingYear = +b.dataset.ky; $("karingMsg").textContent = ""; renderKaring(); });
-$("karingShare").addEventListener("click", async () => {
-  const y = karingYear, aw = karingAwards(y), m = $("karingMsg");
-  const text = `Alkolender ${y} · Årets kåring\n` + aw.map(a => `${a.ico} ${a.lbl}: ${a.beer ? a.beer.name : a.who.join(" & ")} (${a.val})`).join("\n");
-  const url = location.href.split("#")[0] + "#karing";
-  if (navigator.share) { try { await navigator.share({ title: `Alkolender ${y}`, text, url }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
-  try { await navigator.clipboard.writeText(text + "\n" + url); m.textContent = "Kopieret. Indsæt i gruppechatten."; m.className = "form-msg ok"; }
-  catch (e) { m.textContent = "Kunne ikke kopiere."; m.className = "form-msg err"; }
-});
+$("karingYears").addEventListener("click", e => { const b = e.target.closest("[data-ky]"); if (!b) return; karingYear = +b.dataset.ky; renderKaring(); });
 
 /* ---------- main ---------- */
 function update() {
@@ -2144,7 +2132,7 @@ function update() {
   renderQuiz(F);
   renderYears();
 }
-// the menu can wrap to two rows, so the sticky filter bar follows the top bar's real height
+// the sticky filter bar follows the top bar's real height
 const topbar = document.querySelector(".topbar"), nav = document.querySelector(".nav");
 const navFade = () => nav.classList.toggle("more", nav.scrollWidth - nav.clientWidth - nav.scrollLeft > 4);
 const topbarH = () => { document.documentElement.style.setProperty("--topbar-h", topbar.offsetHeight + "px"); navFade(); };
