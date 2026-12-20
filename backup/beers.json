@@ -2369,12 +2369,13 @@
    "Magic": 3.75,
    "Miller": 3.5,
    "Oliver": 3.5,
-   "Peter": 3.75
+   "Peter": 3.75,
+   "Schytte": 3.5
   },
   "tema": "Prøvelse 1: Den nemeanske løve\nDette store kattedyr (se etiketten) havde voldt problemer for den nærmeste landsby, og Herkules blev bedt om at dræbe dyret og bringe skindet tilbage. En af Herkules' farligste opgaver lå foran ham, da det viste sig at løvens skind ikke kunne brydes af bue og pil eller sværd. Efter kort betænkningstid slog han løven i hovedet med sin kølle, og kvalte løven med sine bare hænder. Derefter brugte han løvens egne klør til at skinne den, og brugte derefter skindet som et symbol på hans dåd og som en OP armor.\nDagens øl er på samme måde en kamp mod et kattedyr, og stiller samtidigt spørgsmålet: kunne Herkules ikke bare have brugt katteurt, og løst opgaven smarter not harder.",
   "type": "IPA",
   "type2": "New England",
-  "updated": "2026-11-29T21:05:19.246Z",
+  "updated": "2026-12-17T17:37:30.280Z",
   "url": "https://untp.beer/5fac42dab3"
  },
  "2026-12-01": {
@@ -2541,12 +2542,13 @@
    "Magic": 4,
    "Miller": 4,
    "Oliver": 4,
-   "Peter": 4
+   "Peter": 4,
+   "Schytte": 4
   },
   "tema": null,
   "type": "Sour",
   "type2": "Smoothie",
-  "updated": "2026-12-06T20:18:47.503Z",
+  "updated": "2026-12-16T16:30:29.003Z",
   "url": "https://untp.beer/eP5NO"
  },
  "2026-12-07": {
@@ -2664,12 +2666,14 @@
    "Helm": 4,
    "Magic": 4,
    "Miller": 3.75,
-   "Peter": 4
+   "Oliver": 3.75,
+   "Peter": 4,
+   "Schytte": 3.5
   },
   "tema": "Prima nocte (shortened from the Latin jus primae noctis, meaning \"right of the first night\") refers to a supposed medieval custom where a ruler or feudal lord had the legal right to sleep with a subordinate's bride on her wedding night.\n\nJeg tænker alle os gifte mænd husker, hvordan Peter Rahbæk Juel kom på vores bryllupsnat og man sad med følelsen \"Det skulle have været mig\".\n\nPå samme måde ved jeg af Miller sad med samme følelse da Taylor blev gift tidligere i år og han ikke længere havde dips på Travis Kelce.\n\nUdover det refererer det naturligvis også til dagens sang The Very First Night (Taylor's Version) (From The Vault) fra albummet Red",
   "type": "Sour",
   "type2": "Oud Bruin",
-  "updated": "2026-12-13T11:01:38.971Z",
+  "updated": "2026-12-15T21:10:15.499Z",
   "url": "https://untp.beer/ED4pq"
  },
  "2026-12-12": {
@@ -2683,15 +2687,18 @@
   "name": "Lineage Wheat",
   "price": null,
   "r": {
+   "AC": 3.5,
    "Helm": 3.75,
    "Magic": 3.5,
    "Miller": 3.25,
-   "Peter": 3.25
+   "Oliver": 3.25,
+   "Peter": 3.25,
+   "Schytte": 3.5
   },
   "tema": null,
   "type": "Saison",
   "type2": null,
-  "updated": "2026-12-13T11:02:19.596Z",
+  "updated": "2026-12-19T07:48:51.469Z",
   "url": "https://untp.beer/alQEn"
  },
  "2026-12-13": {
@@ -2705,13 +2712,18 @@
   "name": "Pime Öö PX (Cellar Series)",
   "price": null,
   "r": {
+   "AC": 4.25,
    "Helm": 2.25,
-   "Magic": 4.25
+   "Magic": 4.25,
+   "Miller": 3,
+   "Oliver": 4.25,
+   "Peter": 4.5,
+   "Schytte": 4
   },
   "tema": "Vi skal i dag en tur til Estland – et land, der frem til 1991 var en del af Sovjetunionen. Og dermed har vi allerede vores første forbindelse til temaet om det mørke Østeuropa.\n\nMen det er ikke kun landets historie, der passer ind i temaet. En del af øllens navn, Pime Öö, betyder nemlig \"Den mørke nat\". Bryggeriet beskriver selv øllen som værende brygget til årets mørkeste nat.\n\nOg her skal man lade tankerne vandre hen på den klassiske forestilling om Østeuropa: Lange, isnende vintre, grå betonbygninger, nedslidte lejlighedskomplekser og en mand der hedder Sergei, der har set og oplevet ting, han aldrig kommer til at fortælle nogen om.\n\nOg når vinteren er så hård, som den er i Estland, skal der naturligvis også lidt ekstra varme til. Selv øllen havde brug for lidt spiritus for at komme igennem den hårde estiske vinter og er derfor fadlagret på sherryfade. Det er næsten som at drikke en dessert i en sovjetisk kælder, hvor Sergei sidder et sted i mørket, og ingen helt ved, hvorfor der er så mange låste døre.\n\nSkål – eller som man siger i Estland: Terviseks!",
   "type": "Stout",
   "type2": "Imperial",
-  "updated": "2026-12-13T17:14:08.468Z",
+  "updated": "2026-12-17T17:38:21.940Z",
   "url": "https://untp.beer/e563723bd3"
  },
  "2026-12-13-advent": {
@@ -2725,13 +2737,197 @@
   "name": "Breakfast With Maris",
   "price": null,
   "r": {
+   "AC": 4.25,
    "Helm": 2.75,
-   "Magic": 4
+   "Magic": 4,
+   "Miller": 3.25,
+   "Oliver": 3.75,
+   "Peter": 4.25,
+   "Schytte": 3.75
   },
-  "tema": null,
+  "tema": "Det var en øl med vejret på dåsen",
   "type": "Barley Wine",
   "type2": "English",
-  "updated": "2026-12-13T14:12:34.841Z",
+  "updated": "2026-12-16T18:53:33.825Z",
   "url": "https://untp.beer/zDD8A"
+ },
+ "2026-12-14": {
+  "abv": 0.053,
+  "adv": false,
+  "bag": "Miller",
+  "brew": "Van Ewing",
+  "created": "2026-12-14T21:16:25.517Z",
+  "d": "2026-12-14",
+  "n": 16,
+  "name": "Nary A Cloud",
+  "price": null,
+  "r": {
+   "AC": 4,
+   "Helm": 3.25,
+   "Magic": 3.25,
+   "Miller": 4,
+   "Oliver": 3.25,
+   "Peter": 3,
+   "Schytte": 3
+  },
+  "tema": null,
+  "type": "Sour",
+  "type2": "Fruited",
+  "updated": "2026-12-16T18:53:55.545Z",
+  "url": "https://untp.beer/DVbdV"
+ },
+ "2026-12-15": {
+  "abv": 0.155,
+  "adv": false,
+  "bag": "Oliver",
+  "brew": "Põhjala",
+  "created": "2026-12-15T17:02:10.523Z",
+  "d": "2026-12-15",
+  "n": 17,
+  "name": "Coffee Culture",
+  "price": null,
+  "r": {
+   "AC": 4,
+   "Helm": 2.25,
+   "Magic": 4.5,
+   "Miller": 3,
+   "Oliver": 4.5,
+   "Peter": 4.5,
+   "Schytte": 4.25
+  },
+  "tema": "Hvem elsker ikke kaffe? Og så til morgenmad ! Millioner af mennesker starter dagen med en kop kaffe. \n\nFordi det er en god morgen, eller fordi det ikke er en god morgen. Uanset hvad er kaffe altid sagen.\n\nDagens øl er et kaffekulturelt indslag fra vores estiske venner fra Põhjala. \n\nFun fact, deres bryggeri ligger i en konverteret ubådsfabrik. Hvem elsker ikke ubåde !",
+  "type": "Stout",
+  "type2": "Imperial",
+  "updated": "2026-12-15T21:40:15.822Z",
+  "url": "https://untp.beer/eQgNa"
+ },
+ "2026-12-16": {
+  "abv": 0.06,
+  "adv": false,
+  "bag": "Helm",
+  "brew": "Hop Hooligans",
+  "created": "2026-12-16T16:29:34.329Z",
+  "d": "2026-12-16",
+  "n": 3,
+  "name": "Belle of the Ball",
+  "price": null,
+  "r": {
+   "AC": 3,
+   "Helm": 4,
+   "Oliver": 3.25,
+   "Peter": 3.5,
+   "Schytte": 3.25
+  },
+  "tema": "Det åbenlyse valg er selvfølgelig \"Today was a fairytale\", men ærligt er det en super mid sang som jeg ikke føler har den udstråling vi går efter.\nDerimod skal vi have fat i \"Enchanted\", hvorefter anbefalingen er at smide Life of a Showgirl albummet på.\n\nTSwizzle lever sit eget fairytale er blevet gift i år, men måske vigtigst af alt så er hun popmusikkens ultimative darling. Ingen over, mange under og selvom hendes største hits er fra andre albums kommer Life of a Showgirl som opfølgning på hendes nærmest Magnus Opus tur, hvor hun har været \"The Belle of the Ball\" for hele verdens popfanatikere",
+  "type": "Sour",
+  "type2": "Smoothie",
+  "updated": "2026-12-17T17:37:58.375Z",
+  "url": "https://untp.beer/L35By"
+ },
+ "2026-12-17": {
+  "abv": 0.11,
+  "adv": false,
+  "bag": "Schytte",
+  "brew": "Põhjala",
+  "created": "2026-12-18T20:04:02.099Z",
+  "d": "2026-12-17",
+  "n": 10,
+  "name": "Kihoskh x Winter Bliss",
+  "price": null,
+  "r": {
+   "AC": 3.75,
+   "Helm": 3,
+   "Peter": 3.75,
+   "Schytte": 3
+  },
+  "tema": "Øllen er en winter Bliss, mærk vinteren ramme jer",
+  "type": "Porter",
+  "type2": "Imperial",
+  "updated": "2026-12-20T08:55:49.776Z",
+  "url": "https://untp.beer/EDOgw"
+ },
+ "2026-12-18": {
+  "abv": 0.08,
+  "adv": false,
+  "bag": "Peter",
+  "brew": "Funky Fluid",
+  "created": "2026-12-18T20:06:20.671Z",
+  "d": "2026-12-18",
+  "n": 7,
+  "name": "Gelato Xtreme: Baltic Pancake",
+  "price": null,
+  "r": {
+   "AC": 4.25,
+   "Helm": 4.5,
+   "Magic": 4,
+   "Miller": 4,
+   "Oliver": 3.25,
+   "Peter": 4.25,
+   "Schytte": 4
+  },
+  "tema": "Fra Polen, hvor historien byder på kommunisme, politisk undertrykkelse og betonbygninger i 50 nuancer af grå, kommer denne 8 % dessertbombe.\n\nMed smagsnoter af tyttebær, blåbær, hindbær, tranebær, vanilje, kanel og ahornsirup er det nærmest, som om den polske bedstemor Babushka Olga har besluttet sig for at bage sig ud af den kolde krig – med en opskrift, hun har stjålet fra en afdød nabo i køen til brødrationerne.\n\nNavnet Baltic Pancake leder tankerne hen på Østersøens iskolde kyster, sovjetiske skygger og pandekager, der har overlevet både krig, hungersnød og tre politiske regimer.\n\nEn øl, der kombinerer Østeuropas mørke historie med en dessert så sød, at selv Stalin ville have fået tandpine. Og med 8 % alkohol er der rigeligt til at dulme minderne om dengang, bedstefar forsvandt en nat og kom hjem som et mindesmærke.\n\nSkål - eller som man siger i Polen, Na zdrowie",
+  "type": "Sour",
+  "type2": "Smoothie",
+  "updated": "2026-12-20T08:21:09.392Z",
+  "url": "https://untp.beer/062b88f405"
+ },
+ "2026-12-19": {
+  "abv": 0.08,
+  "adv": false,
+  "bag": "Miller",
+  "brew": "Equilibrium Brewery",
+  "created": "2026-12-20T08:22:50.786Z",
+  "d": "2026-12-19",
+  "n": 15,
+  "name": "Morning Haze",
+  "price": null,
+  "r": {
+   "AC": 3.75,
+   "Helm": 3.5,
+   "Magic": 3.5,
+   "Miller": 3.75,
+   "Oliver": 3.25,
+   "Peter": 3.5,
+   "Schytte": 3.75
+  },
+  "tema": null,
+  "type": "IPA",
+  "type2": "Double New England",
+  "updated": "2026-12-20T08:23:50.036Z",
+  "url": "https://untp.beer/d0Agq"
+ },
+ "2026-12-20": {
+  "abv": 0.07,
+  "adv": false,
+  "bag": "Magic",
+  "brew": "Mortalis Brewing Company",
+  "created": "2026-12-20T08:26:15.651Z",
+  "d": "2026-12-20",
+  "n": 22,
+  "name": "Hydra | Raspberry + Strawberry + Pink Guava",
+  "price": null,
+  "r": {},
+  "tema": null,
+  "type": "Sour",
+  "type2": "Smoothie",
+  "updated": "2026-12-20T08:26:15.651Z",
+  "url": "https://untp.beer/Y6yKG"
+ },
+ "2026-12-20-advent": {
+  "abv": 0.08,
+  "adv": true,
+  "bag": "Peter",
+  "brew": "Pravda Brewery",
+  "created": "2026-12-20T08:28:10.930Z",
+  "d": "2026-12-20",
+  "n": 8,
+  "name": "Putin Huylo",
+  "price": null,
+  "r": {},
+  "tema": "Vi skal denne gang en tur til Ukraine – nærmere bestemt Lviv i det vestlige Ukraine, hvor bryggeriet Pravda holder til. Og hvis der er noget, der passer til temaet om det mørke Østeuropa, så er det forholdet mellem Ukraine og Rusland.\n\nØllen hedder Putin Huylo, hvilket på godt dansk kan oversættes til noget i retning af \"Putin er et pikhoved\". \n\nPå etiketten ser vi Putin portrætteret som en slags moderne zar – halvnøgen på en overdådig trone, med et ansigtsudtryk, der mest af alt signalerer, at han lige har fået at vide, at Ukraine ikke længere ønsker at være en del af hans lille kongerige.\n\nOg det er her, gode gamle Sergei igen kommer ind i billedet. Forestil jer Sergei, der sidder i sin fugtige lejlighed i en forstad til Moskva, mens han ser Putin på stats-tv. Han har ikke haft råd til varme i over et halvt år, hans vodka er blevet fortyndet tre gange, og hans nabo er netop blevet indkaldt til militæret for 17. gang. Men heldigvis har han stadig sin Pravda – som ironisk nok betyder \"sandhed\" – selvom den sjældent indeholder noget af den.\n\nØllen er en humlet Golden Ale på hele 8 %, så der er trods alt lidt styrke i den ukrainske modstand. Og med bryggeriets navn, Pravda, er budskabet ikke til at tage fejl af: Sandheden skal frem, og Putin må gerne holde sin kæft.\n\nEn passende afslutning på vores rejse gennem det mørke Østeuropa – med en øl, der ikke bare smager af humle, men også af politisk modstand, russisk storhedsvanvid og en meget berettiget langemand i retning af Kreml.\n\nSkål – eller som man siger i Ukraine: Budmo!",
+  "type": "Belgian Strong Golden Ale",
+  "type2": null,
+  "updated": "2026-12-20T08:54:51.242Z",
+  "url": "https://untp.beer/rBeMX"
  }
 }
