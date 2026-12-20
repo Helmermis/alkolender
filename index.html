@@ -441,6 +441,34 @@ footer { padding-block: 60px 40px; color: var(--muted); font-size: var(--t-sm); 
 footer .wrap { display: grid; gap: 8px; border-top: 1px solid var(--line); padding-top: 24px; }
 footer .sign { font-family: var(--f-display); color: var(--gold); font-size: var(--t-xl); }
 
+/* ---------- mangler at rate (hero) ---------- */
+.missing { margin-top: 12px; max-width: 460px; display: grid; gap: 6px; }
+.miss { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; background: var(--raised); border: 1px solid var(--line); border-radius: var(--r); padding: 8px 12px; font-size: var(--t-sm); text-align: left; color: var(--snow); width: 100%; }
+button.miss { cursor: pointer; }
+button.miss:hover { border-color: var(--gold); }
+.miss > small { font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); font-size: var(--t-xs); }
+.miss.done > small { color: #5fd39b; }
+.miss .dperson .face { width: 24px; height: 24px; }
+.miss-note { font-size: var(--t-sm); color: var(--muted); margin: 0; }
+.miss-note b { color: var(--snow); }
+
+/* ---------- årets kåring ---------- */
+.awards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.award { position: relative; background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--gold); border-radius: var(--r); padding: 16px; display: grid; gap: 6px; align-content: start; min-width: 0; text-align: left; color: var(--snow); font: inherit; }
+.award.bad { border-top-color: var(--red); }
+button.award { cursor: pointer; }
+button.award:hover { border-color: var(--gold); }
+.award .lbl { font-family: var(--f-mono); font-size: var(--t-xs); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+.award.bad .lbl { color: #ff9a9c; }
+.award .ico { position: absolute; right: 14px; top: 12px; font-size: 1.6rem; }
+.award .win { font-family: var(--f-display); font-weight: 400; font-size: var(--t-xl); line-height: 1.05; overflow-wrap: anywhere; padding-right: 32px; }
+.award .win.beer { font-size: var(--t-lg); line-height: 1.15; }
+.award .dpeople { margin-top: 2px; }
+.award .sub { font-size: var(--t-sm); color: var(--muted); }
+.award .val { font-family: var(--f-mono); font-weight: 600; color: var(--gold); }
+.karing-tools { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-bottom: 18px; }
+.karing-lock { display: grid; gap: 12px; justify-items: start; }
+
 @media (max-width: 900px) {
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stats .stat:last-child { grid-column: span 2; }
@@ -476,6 +504,7 @@ footer .sign { font-family: var(--f-display); color: var(--gold); font-size: var
     <div class="wrap">
       <a class="brand" href="#top">ALKOLENDER</a>
       <nav class="nav" aria-label="Sektioner">
+        <a href="#karing" id="karingNav" hidden>Årets kåring</a>
         <a href="#kalender">Kalenderen</a>
         <a href="#temaer" id="themeNav" hidden>Temaerne</a>
         <a href="#hitliste">Hitlisten</a>
@@ -517,6 +546,7 @@ footer .sign { font-family: var(--f-display); color: var(--gold); font-size: var
           <button class="btn gold" type="button" id="loginBtn" hidden>Log ind med Google</button>
           <button class="reset" type="button" id="logoutBtn" hidden>Log ud</button>
         </div>
+        <div class="missing" id="missing" hidden aria-live="polite"></div>
         <div class="daily" id="daily" hidden aria-label="Dagens Hater og Dagens Elsker">
           <div class="daily-head">
             <button class="dnav" type="button" id="dPrev" aria-label="Dagen før">‹</button>
@@ -552,6 +582,22 @@ footer .sign { font-family: var(--f-display); color: var(--gold); font-size: var
   </div>
 
   <main>
+    <section class="block" id="karing" hidden>
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow">Juleaftens store uddeling</div>
+          <h2>Årets <span>kåring</span></h2>
+          <p>Vinderne af året, regnet ud fra alle årets øl. Kåringen bruger ikke filtrene ovenfor. Det levende år bliver kåret juleaften.</p>
+        </div>
+        <div class="karing-tools">
+          <div class="chips" id="karingYears" role="group" aria-label="Kåringens år"></div>
+          <button class="btn gold" type="button" id="karingShare">Del kåringen</button>
+          <span class="form-msg" id="karingMsg" role="status"></span>
+        </div>
+        <div id="karingBody"></div>
+      </div>
+    </section>
+
     <section class="block" id="kalender">
       <div class="wrap">
         <div class="sec-head">
@@ -1494,6 +1540,7 @@ function drawBeer() {
       <div class="facts">${facts.map(f => `<span class="pill">${f}</span>`).join("")}</div>
       ${themeOf(b.y, b.bag) ? `<div class="pill" style="justify-self:start;border-color:${pc(b.bag)}">Tema: ${esc(themeOf(b.y, b.bag).title)}</div>${b.tema ? `<p class="form-note story">${esc(b.tema)}</p>` : ""}` : ""}
       <div class="bagline">${b.bag ? face(b.bag) : ""}<span>Bagmand: <b>${esc(b.bag || "ukendt")}</b>${b.haters.length ? ` &nbsp;·&nbsp; Dagens Hater: <b style="color:var(--red)">${b.haters.map(esc).join(" &amp; ")}</b>` : ""}</span></div>
+      ${b.live ? missingNote(b) : ""}
       <div class="rbars">${ratings.map(([p, v]) => `<div class="rbar${b.haters.includes(p) ? " hater" : ""}"><span class="who">${dot(p)}${esc(p)}</span><span class="tr"><i style="width:${v / 5 * 100}%"></i></span><span class="v">${fmt(v)}</span></div>`).join("")}</div>
       <div class="card-foot">
         ${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">Se på Untappd ↗</a>` : "<span></span>"}
@@ -1783,6 +1830,7 @@ function showLive() {
   $("exportBtn").hidden = !writable || !BEERS.length; // the export lists unopened doors too, so only for writers
   $("loginBtn").hidden = !out;
   $("logoutBtn").hidden = !(auth && auth.user);
+  renderMissing(); // who can click it changes with login
 }
 $("loginBtn").addEventListener("click", () => auth && auth.signIn().catch(e => {
   if (e && e.code === "auth/popup-blocked") $("liveStatus").textContent = "Browseren blokerede login-vinduet. Tillad popups for siden og prøv igen.";
@@ -1978,6 +2026,100 @@ $("dBeer").addEventListener("click", () => {
   if (door) setTimeout(() => door.click(), 300);
 });
 
+/* ---------- mangler at rate ---------- */
+// The live year's beers for today (the day's door and an advent beer on Sundays), with who has not rated yet.
+// It names people only, never the beer, so a closed door stays a secret.
+const missingOf = b => PEOPLE.filter(p => b.r[p] == null);
+const missingNote = b => {
+  const m = missingOf(b);
+  return `<p class="miss-note">${m.length ? `Mangler at rate: <b>${m.map(esc).join(", ")}</b>` : "Alle har ratet."}</p>`;
+};
+function renderMissing() {
+  const box = $("missing"), today = isoDay(new Date());
+  const list = liveOn ? BEERS.filter(b => b.live && b.d === today).sort((a, b) => a.adv - b.adv) : [];
+  box.hidden = !list.length;
+  if (!list.length) { box.innerHTML = ""; return; }
+  box.innerHTML = list.map(b => {
+    const m = missingOf(b), tag = writable ? "button" : "div", door = b.adv ? b.advNo + ". advent" : "Låge " + dayLbl(b);
+    const body = m.length
+      ? `<small>${door} · mangler at rate</small><span class="dpeople">${m.map(p => `<span class="dperson">${face(p)}${esc(p)}</span>`).join("")}</span>`
+      : `<small>${door} · alle har ratet ✓</small>`;
+    return `<${tag} class="miss${m.length ? "" : " done"}"${writable ? ` type="button" data-key="${esc(b.id.slice(2))}" aria-label="${esc(door)}: ${m.length ? "ret ratings, mangler " + esc(m.join(", ")) : "alle har ratet"}"` : ""}>${body}</${tag}>`;
+  }).join("");
+}
+$("missing").addEventListener("click", e => { const t = e.target.closest("[data-key]"); if (t && writable) openEntry({ key: t.dataset.key }); });
+
+/* ---------- årets kåring ---------- */
+// The year's winners from all of that year's beers (not the page filters). The live year is crowned on
+// Christmas Eve; before that the newest finished year is shown.
+let karingYear = null;
+const karingOpen = y => y < LIVE || isoDay(new Date()) >= `${LIVE}-12-24`;
+function karingAwards(y) {
+  const L = BEERS.filter(b => b.y === y), rated = L.filter(b => b.avg != null);
+  if (!rated.length) return [];
+  const ppl = PEOPLE.filter(p => L.some(b => b.r[p] != null));
+  const best = [...rated].sort((a, b) => b.avg - a.avg)[0], worst = [...rated].sort((a, b) => a.avg - b.avg)[0];
+  const split = [...rated].filter(b => Object.keys(b.r).length > 1).sort((a, b) => b.spread - a.spread)[0];
+  // most days with the day's lowest (or highest) rating; a tie shares the title
+  const topBy = (f, min = 1) => {
+    const rows = ppl.map(p => ({ p, v: f(p) })).filter(x => x.v != null && x.v >= min);
+    const hi = Math.max(...rows.map(x => x.v));
+    return rows.length ? { who: rows.filter(x => x.v === hi).map(x => x.p), v: hi } : null;
+  };
+  const hater = topBy(p => L.filter(b => b.haters.includes(p)).length);
+  const lover = topBy(p => L.filter(b => b.lovers.includes(p)).length);
+  const bags = PEOPLE.map(p => ({ p, l: rated.filter(b => b.bag === p) })).filter(x => x.l.length >= 2).map(x => ({ ...x, v: mean(x.l.map(b => b.avg)) })).sort((a, b) => b.v - a.v);
+  let pair = null;
+  for (let i = 0; i < ppl.length; i++) for (let j = i + 1; j < ppl.length; j++) {
+    const a = ppl[i], c = ppl[j], both = L.filter(b => b.r[a] != null && b.r[c] != null);
+    if (both.length < 4) continue;
+    const v = mean(both.map(b => Math.abs(b.r[a] - b.r[c])));
+    if (!pair || v < pair.v) pair = { who: [a, c], v, n: both.length };
+  }
+  const out = [];
+  out.push({ ico: "🏆", lbl: "Årets øl", beer: best, val: fmt(best.avg), sub: [best.brew, best.bag && "bagmand " + best.bag].filter(Boolean).join(" · ") });
+  out.push({ ico: "🪣", lbl: "Årets bundskraber", bad: true, beer: worst, val: fmt(worst.avg), sub: [worst.brew, worst.bag && "bagmand " + worst.bag].filter(Boolean).join(" · ") });
+  if (bags.length) { const t = themeOf(y, bags[0].p); out.push({ ico: "🎅", lbl: "Årets bagmand", who: [bags[0].p], val: fmt(bags[0].v), sub: `snit for ${bags[0].l.length} øl${t ? " · tema: " + t.title : ""}` }); }
+  if (hater) out.push({ ico: "😠", lbl: "Årets Hater", bad: true, who: hater.who, val: String(hater.v), sub: `dage som Dagens Hater` });
+  if (lover) out.push({ ico: "😍", lbl: "Årets Elsker", who: lover.who, val: String(lover.v), sub: `dage som Dagens Elsker` });
+  if (split && split.spread > 0) out.push({ ico: "⚡", lbl: "Mest splittende øl", beer: split, val: fmt(split.spread), sub: `point mellem højeste og laveste rating` });
+  if (pair) out.push({ ico: "🤝", lbl: "Årets smagsmakkere", who: pair.who, val: fmt(pair.v), sub: `point uenige i snit over ${pair.n} øl` });
+  return out;
+}
+function renderKaring() {
+  const ys = YEARS.filter(karingOpen), sec = $("karing");
+  sec.hidden = $("karingNav").hidden = !ys.length;
+  if (!ys.length) return;
+  if (!ys.includes(karingYear)) karingYear = ys[ys.length - 1];
+  const y = karingYear;
+  $("karingYears").innerHTML = ys.map(k => `<button class="chip" type="button" data-ky="${k}" aria-pressed="${k === y}">${k}</button>`).join("");
+  // the live year's winners would give away doors this visitor has not opened yet
+  const closed = BEERS.filter(b => b.y === y && !visible(b));
+  $("karingShare").hidden = !!closed.length;
+  if (closed.length) {
+    $("karingBody").innerHTML = `<div class="panel karing-lock"><p class="note" style="margin:0">Du har ${closed.length} ${closed.length === 1 ? "lukket låge" : "lukkede låger"} i ${y}. Kåringen afslører hvad der er bag dem.</p><button class="btn" type="button" id="karingReveal">Åbn alle låger og se kåringen</button></div>`;
+    $("karingReveal").onclick = () => { closed.forEach(b => state.open.add(b.id)); reveal(closed.map(b => b.id), 0); };
+    return;
+  }
+  const aw = karingAwards(y);
+  if (!aw.length) { $("karingBody").innerHTML = `<div class="panel empty">Ingen ratede øl i ${y}.</div>`; return; }
+  $("karingBody").innerHTML = `<div class="awards">${aw.map(a => {
+    const tag = a.beer ? "button" : "div";
+    const win = a.beer ? `<div class="win beer">${esc(a.beer.name)}</div>` : `<div class="dpeople">${a.who.map(p => `<span class="dperson">${face(p)}<span class="win">${esc(p)}</span></span>`).join("")}</div>`;
+    return `<${tag} class="award${a.bad ? " bad" : ""}"${a.beer ? ` type="button" data-beer="${a.beer.id}"` : ""}><span class="ico" aria-hidden="true">${a.ico}</span><span class="lbl">${esc(a.lbl)}</span>${win}<div class="sub"><span class="val">${esc(a.val)}</span> ${esc(a.sub)}</div></${tag}>`;
+  }).join("")}</div>`;
+  bindTips($("karingBody"));
+}
+$("karingYears").addEventListener("click", e => { const b = e.target.closest("[data-ky]"); if (!b) return; karingYear = +b.dataset.ky; $("karingMsg").textContent = ""; renderKaring(); });
+$("karingShare").addEventListener("click", async () => {
+  const y = karingYear, aw = karingAwards(y), m = $("karingMsg");
+  const text = `Alkolender ${y} · Årets kåring\n` + aw.map(a => `${a.ico} ${a.lbl}: ${a.beer ? a.beer.name : a.who.join(" & ")} (${a.val})`).join("\n");
+  const url = location.href.split("#")[0] + "#karing";
+  if (navigator.share) { try { await navigator.share({ title: `Alkolender ${y}`, text, url }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
+  try { await navigator.clipboard.writeText(text + "\n" + url); m.textContent = "Kopieret. Indsæt i gruppechatten."; m.className = "form-msg ok"; }
+  catch (e) { m.textContent = "Kunne ikke kopiere."; m.className = "form-msg err"; }
+});
+
 /* ---------- main ---------- */
 function update() {
   save();
@@ -1987,7 +2129,9 @@ function update() {
   document.getElementById("fcount").textContent = `${F.length} af ${BEERS.filter(visible).length} øl`;
   renderHero(F);
   renderAdvent();
+  renderMissing();
   renderDaily();
+  renderKaring();
   renderCalendars();
   renderThemes();
   renderHitlist(F);
@@ -2010,7 +2154,7 @@ topbarH();
 let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { const F = filtered(); renderAlko(F); renderPris(F); }, 150); });
 update();
 let tickDay = isoDay(new Date());
-tick(); setInterval(() => { tick(); const d = isoDay(new Date()); if (d !== tickDay) { tickDay = d; renderAdvent(); } }, 1000);
+tick(); setInterval(() => { tick(); const d = isoDay(new Date()); if (d !== tickDay) { tickDay = d; renderAdvent(); renderMissing(); renderKaring(); } }, 1000);
 
 // Live rows come from the artifact's shared db inside the viewer, or from Firebase on the stand-alone site.
 // With neither (a saved copy, no Firebase settings) the page stays the static baked report.
