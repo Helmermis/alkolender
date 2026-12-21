@@ -2511,9 +2511,10 @@
   "d": "2026-12-06",
   "n": 1,
   "name": "Bipolar Bear",
-  "price": null,
+  "price": 62,
   "r": {
    "AC": 3.5,
+   "Helm": 3.75,
    "Magic": 4,
    "Miller": 3.75,
    "Oliver": 3,
@@ -2523,7 +2524,7 @@
   "tema": "He made that bitch famous\n\nDagens sang: Famous - Kanye West",
   "type": "IPA",
   "type2": "New England",
-  "updated": "2026-12-07T16:52:36.038Z",
+  "updated": "2026-12-20T16:15:46.608Z",
   "url": "https://untp.beer/9azPK"
  },
  "2026-12-06-advent": {
@@ -2560,7 +2561,7 @@
   "d": "2026-12-07",
   "n": 2,
   "name": "All Things Nice",
-  "price": null,
+  "price": 65,
   "r": {
    "AC": 3.25,
    "Helm": 3.75,
@@ -2573,7 +2574,7 @@
   "tema": "Basic White Girl \n\nWhite Girl Anthem: You Belong With Me - Taylor Swift",
   "type": "Pumpkin Beer",
   "type2": null,
-  "updated": "2026-12-08T16:45:13.745Z",
+  "updated": "2026-12-20T15:38:16.445Z",
   "url": "https://untp.beer/J2z9a"
  },
  "2026-12-08": {
@@ -2660,7 +2661,7 @@
   "d": "2026-12-11",
   "n": 4,
   "name": "Prima Nocte (Batch 002)",
-  "price": null,
+  "price": 100,
   "r": {
    "AC": 3.25,
    "Helm": 4,
@@ -2673,7 +2674,7 @@
   "tema": "Prima nocte (shortened from the Latin jus primae noctis, meaning \"right of the first night\") refers to a supposed medieval custom where a ruler or feudal lord had the legal right to sleep with a subordinate's bride on her wedding night.\n\nJeg tænker alle os gifte mænd husker, hvordan Peter Rahbæk Juel kom på vores bryllupsnat og man sad med følelsen \"Det skulle have været mig\".\n\nPå samme måde ved jeg af Miller sad med samme følelse da Taylor blev gift tidligere i år og han ikke længere havde dips på Travis Kelce.\n\nUdover det refererer det naturligvis også til dagens sang The Very First Night (Taylor's Version) (From The Vault) fra albummet Red",
   "type": "Sour",
   "type2": "Oud Bruin",
-  "updated": "2026-12-15T21:10:15.499Z",
+  "updated": "2026-12-20T15:37:53.668Z",
   "url": "https://untp.beer/ED4pq"
  },
  "2026-12-12": {
@@ -2810,7 +2811,7 @@
   "d": "2026-12-16",
   "n": 3,
   "name": "Belle of the Ball",
-  "price": null,
+  "price": 79,
   "r": {
    "AC": 3,
    "Helm": 4,
@@ -2821,7 +2822,7 @@
   "tema": "Det åbenlyse valg er selvfølgelig \"Today was a fairytale\", men ærligt er det en super mid sang som jeg ikke føler har den udstråling vi går efter.\nDerimod skal vi have fat i \"Enchanted\", hvorefter anbefalingen er at smide Life of a Showgirl albummet på.\n\nTSwizzle lever sit eget fairytale er blevet gift i år, men måske vigtigst af alt så er hun popmusikkens ultimative darling. Ingen over, mange under og selvom hendes største hits er fra andre albums kommer Life of a Showgirl som opfølgning på hendes nærmest Magnus Opus tur, hvor hun har været \"The Belle of the Ball\" for hele verdens popfanatikere",
   "type": "Sour",
   "type2": "Smoothie",
-  "updated": "2026-12-17T17:37:58.375Z",
+  "updated": "2026-12-20T15:37:35.764Z",
   "url": "https://untp.beer/L35By"
  },
  "2026-12-17": {
@@ -2906,11 +2907,17 @@
   "n": 22,
   "name": "Hydra | Raspberry + Strawberry + Pink Guava",
   "price": null,
-  "r": {},
+  "r": {
+   "AC": 4,
+   "Helm": 4.75,
+   "Magic": 4,
+   "Miller": 4.25,
+   "Peter": 4
+  },
   "tema": null,
   "type": "Sour",
   "type2": "Smoothie",
-  "updated": "2026-12-20T08:26:15.651Z",
+  "updated": "2026-12-20T17:53:22.812Z",
   "url": "https://untp.beer/Y6yKG"
  },
  "2026-12-20-advent": {
@@ -2923,11 +2930,15 @@
   "n": 8,
   "name": "Putin Huylo",
   "price": null,
-  "r": {},
+  "r": {
+   "Helm": 3,
+   "Magic": 3.25,
+   "Peter": 3.5
+  },
   "tema": "Vi skal denne gang en tur til Ukraine – nærmere bestemt Lviv i det vestlige Ukraine, hvor bryggeriet Pravda holder til. Og hvis der er noget, der passer til temaet om det mørke Østeuropa, så er det forholdet mellem Ukraine og Rusland.\n\nØllen hedder Putin Huylo, hvilket på godt dansk kan oversættes til noget i retning af \"Putin er et pikhoved\". \n\nPå etiketten ser vi Putin portrætteret som en slags moderne zar – halvnøgen på en overdådig trone, med et ansigtsudtryk, der mest af alt signalerer, at han lige har fået at vide, at Ukraine ikke længere ønsker at være en del af hans lille kongerige.\n\nOg det er her, gode gamle Sergei igen kommer ind i billedet. Forestil jer Sergei, der sidder i sin fugtige lejlighed i en forstad til Moskva, mens han ser Putin på stats-tv. Han har ikke haft råd til varme i over et halvt år, hans vodka er blevet fortyndet tre gange, og hans nabo er netop blevet indkaldt til militæret for 17. gang. Men heldigvis har han stadig sin Pravda – som ironisk nok betyder \"sandhed\" – selvom den sjældent indeholder noget af den.\n\nØllen er en humlet Golden Ale på hele 8 %, så der er trods alt lidt styrke i den ukrainske modstand. Og med bryggeriets navn, Pravda, er budskabet ikke til at tage fejl af: Sandheden skal frem, og Putin må gerne holde sin kæft.\n\nEn passende afslutning på vores rejse gennem det mørke Østeuropa – med en øl, der ikke bare smager af humle, men også af politisk modstand, russisk storhedsvanvid og en meget berettiget langemand i retning af Kreml.\n\nSkål – eller som man siger i Ukraine: Budmo!",
   "type": "Belgian Strong Golden Ale",
   "type2": null,
-  "updated": "2026-12-20T08:54:51.242Z",
+  "updated": "2026-12-20T17:47:47.914Z",
   "url": "https://untp.beer/rBeMX"
  }
 }
