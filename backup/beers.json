@@ -2912,12 +2912,14 @@
    "Helm": 4.75,
    "Magic": 4,
    "Miller": 4.25,
-   "Peter": 4
+   "Oliver": 3.25,
+   "Peter": 4,
+   "Schytte": 4
   },
   "tema": null,
   "type": "Sour",
   "type2": "Smoothie",
-  "updated": "2026-12-20T17:53:22.812Z",
+  "updated": "2026-12-21T18:49:01.394Z",
   "url": "https://untp.beer/Y6yKG"
  },
  "2026-12-20-advent": {
@@ -2931,14 +2933,40 @@
   "name": "Putin Huylo",
   "price": null,
   "r": {
+   "AC": 3.25,
    "Helm": 3,
    "Magic": 3.25,
-   "Peter": 3.5
+   "Oliver": 2.75,
+   "Peter": 3.5,
+   "Schytte": 3.5
   },
   "tema": "Vi skal denne gang en tur til Ukraine – nærmere bestemt Lviv i det vestlige Ukraine, hvor bryggeriet Pravda holder til. Og hvis der er noget, der passer til temaet om det mørke Østeuropa, så er det forholdet mellem Ukraine og Rusland.\n\nØllen hedder Putin Huylo, hvilket på godt dansk kan oversættes til noget i retning af \"Putin er et pikhoved\". \n\nPå etiketten ser vi Putin portrætteret som en slags moderne zar – halvnøgen på en overdådig trone, med et ansigtsudtryk, der mest af alt signalerer, at han lige har fået at vide, at Ukraine ikke længere ønsker at være en del af hans lille kongerige.\n\nOg det er her, gode gamle Sergei igen kommer ind i billedet. Forestil jer Sergei, der sidder i sin fugtige lejlighed i en forstad til Moskva, mens han ser Putin på stats-tv. Han har ikke haft råd til varme i over et halvt år, hans vodka er blevet fortyndet tre gange, og hans nabo er netop blevet indkaldt til militæret for 17. gang. Men heldigvis har han stadig sin Pravda – som ironisk nok betyder \"sandhed\" – selvom den sjældent indeholder noget af den.\n\nØllen er en humlet Golden Ale på hele 8 %, så der er trods alt lidt styrke i den ukrainske modstand. Og med bryggeriets navn, Pravda, er budskabet ikke til at tage fejl af: Sandheden skal frem, og Putin må gerne holde sin kæft.\n\nEn passende afslutning på vores rejse gennem det mørke Østeuropa – med en øl, der ikke bare smager af humle, men også af politisk modstand, russisk storhedsvanvid og en meget berettiget langemand i retning af Kreml.\n\nSkål – eller som man siger i Ukraine: Budmo!",
   "type": "Belgian Strong Golden Ale",
   "type2": null,
-  "updated": "2026-12-20T17:47:47.914Z",
+  "updated": "2026-12-21T20:08:30.984Z",
   "url": "https://untp.beer/rBeMX"
+ },
+ "2026-12-21": {
+  "abv": 0.08,
+  "adv": false,
+  "bag": "AC",
+  "brew": "Phase Three Brewing",
+  "created": "2026-12-21T16:08:32.961Z",
+  "d": "2026-12-21",
+  "n": 26,
+  "name": "Double Pixel",
+  "price": null,
+  "r": {
+   "AC": 3.75,
+   "Helm": 3.5,
+   "Magic": 3.5,
+   "Oliver": 3.5,
+   "Peter": 3.75
+  },
+  "tema": "Dagens øl ligger sig op ad retro arkadespil... Som gen X selvfølgelig spillede i stor grad.",
+  "type": "IPA",
+  "type2": "Double New England",
+  "updated": "2026-12-21T20:08:11.422Z",
+  "url": "https://untp.beer/zPp76"
  }
 }
